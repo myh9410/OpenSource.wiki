@@ -1,37 +1,21 @@
-# 테트리스(기본적인 기능들)
-### S,Z,J,L,I,T,O모양의 블럭.
-### 테트리스 블럭이 위에서 아래로 떨어짐.
-### 테트리스 블럭이 한줄을 채우면 한줄이 지워짐.
-![줄 삭제 전](https://github.com/myh9410/OpenSource/blob/master/screenshots/beforeDeletion.png)
-![줄 삭제 후](https://github.com/myh9410/OpenSource/blob/master/screenshots/afterDeletion.png)
+# Pygame - Tetris
+## 간단한 소개
+### 1984년 구소련의 프로그래머 알렉세이 파지노프가 만든 퍼즐 게임. 그리고 게임 역사의 레전드가 된 게임. 2017년 기준으로 33주년을 맞았다. 
 
-### 테트리스 블럭의 회전
+게임의 룰은 벽돌을 쌓으면서 그 벽돌이 한 줄을 꽉 채우면 그 줄은 사라지고 이런 식으로 벽돌이 맨 위까지 안 쌓이게 끝까지 버티면서 플레이하는 게임이다.
 
-
-# 테트리스(추가적인 기능들)
-## 메뉴박스
-### 홀딩한 테트리스 블럭
-### 다음에 나올 테트리스 블럭
-### 현재 점수
-### 다음 레벨업까지 지워야 할 줄의 갯수
-![오른쪽 블럭이 메뉴박스이다.](https://github.com/myh9410/OpenSource/blob/master/screenshots/inGame1.png)
-
-## 추가 기능
-### 홀딩 기능
-### 블럭 역방향 회전 기능 
-### esc키를 통한 강제 종료
-### p키를 통한 pause화면
-![pause화면](https://github.com/myh9410/OpenSource/blob/master/screenshots/pause.png)
-### 시작과 게임오버 화면
-![시작화면](https://github.com/myh9410/OpenSource/blob/master/screenshots/start.png)
-![게임오버화면](https://github.com/myh9410/OpenSource/blob/master/screenshots/gameover.png)
-### 섀도우 기능(블럭이 떨어질 위치를 보여줌)
-![섀도우 기능](https://github.com/myh9410/OpenSource/blob/master/screenshots/runningTetris.png)
- 
-
-
-
-
-
-
-
+알렉세이 파지노프가 전통 퍼즐게임인 '펜토미노(Pentomino)' 를 개량하여 만든 것. 5개의 사각형이 조합된 모양의 도형들을 이용하던 '펜토미노' 가 1984년 당시의 기술로는 게임화하기에 다소 복잡했던 까닭에 이를 4개의 사각형 조합으로 개량하면서 이름도 'Tetra~(4개의)' 를 붙인 '테트리스' 로 붙였다.
+## S,Z,J,L,I,T,O모양의 블럭
+![이런 형식으로 각각 모양의 블럭을 생성](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_tetrimino.png)
+## Start and Game Over screen
+![인게임에서 시작화면](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_StartScreen.png)
+![인게임에서 게임 오버 화면](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_GameOverScreen.png)
+## Menu Box
+![게임 실행시 보이는 우측의 메뉴 박스](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_InGameUI.png)
+## Holding, Pause
+![홀딩과 퍼즈를 작동시켜주는 코드](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_LvUP_Pause_Holding.png)
+## Rotation, Reverse Rotation, block movement
+![회전과 역회전 블럭의 좌우 움직임에대한 코드](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_rotation_left_right_move.png)
+## Block movement in game
+![인게임에서 블럭 생성, 제거 등](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_InGameScreen.png)
+![인게임에서 블럭 생성, 제거 등](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_Remove_dropBlock.png)

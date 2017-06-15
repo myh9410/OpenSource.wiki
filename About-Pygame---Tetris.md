@@ -18,11 +18,19 @@
 
 ## Menu Box
 ![게임 실행시 보이는 우측의 메뉴 박스](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_InGameUI.png)
-
+### 인 게임에서 블럭이 떨어지는 보드 우측에 직사각형을 생성, 그 후 그 위에 HOLD, NEXT, SCORE, LEVEL, GOAL 등의 텍스트와 그 텍스트 아래에 HOLD와 NEXT에는 현재 홀딩한 블럭과 다음에 나올 블럭을, SCORE에는 현재 점수를, LEVEL에는 현재 레벨을 GOAL에는 다음 레벨로 올라가기 위해서 지워야하는 라인의 갯수를 나타냄.
 ## Holding, Pause
 ![홀딩과 퍼즈를 작동시켜주는 코드](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_LvUP_Pause_Holding.png)
+### 홀딩기능 퍼즈기능을 보여주는 코드
+### event.key를 통해서 p키를 눌렀을 때는 pause라는 변수를 True값으로 바꿔주고 if pause : 의 부분을 실행. 떨어지고 있던 블럭을 안보이도록 설정해주고, 퍼즈 화면을 보여줌. 퍼즈 상태에서 아무 키나 눌렀을 때 퍼즈가 풀리고 떨어지고 있던 블럭이 다시 그 위치에서부터 떨어지도록 설정함.
+### 홀딩 기능의 경우 초기 설정에서 hold_mino = -1로 설정해 뒀는데 이를 mino (랜덤으로 1~7사이의 블럭을 받음)(현재 떨어지고 있는 블럭)로 설정 해준다. 그리고 mino를 next_mino(다음에 떨어질 블럭)으로 바꿔주고 next_mino를 랜덤으로 1~7사이의 블럭을 받을 수 있도록 설정한다.  홀딩을 풀 경우, hold_mino와 mino를 각각 mino와 hold_mino로 바꿔줌으로써 홀딩해둔 블럭이 다시 떨어지는 블럭이 되도록, 떨어지고 있던 블럭이 홀딩된 블럭이 되도록 설정함.
+
+
 ## Rotation, Reverse Rotation, block movement
 ![회전과 역회전 블럭의 좌우 움직임에대한 코드](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_rotation_left_right_move.png)
+### 회전과 역회전의 경우 is_turnable 함수를 이용해서 돌릴 수 있는 블럭인지 아닌지 확인한다. 돌릴 수 있는 블럭의 경우 dx와 dy의 값을 바꿔주어서 회전되도록 설정하고, rotation이라는 변수를 통해 360도 다 돌아 갔을 시에는 rotation =0일때랑 다시 같은 형태가 되도록 설정한다. 역회전의 경우는 rotation이라는 변수를 정방향 회전하던 것의 반대로 회전하도록 설정함.
+
 ## Block movement in game
 ![인게임에서 블럭 생성, 제거 등](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_InGameScreen.png)
 ![인게임에서 블럭 생성, 제거 등](https://github.com/myh9410/OpenSource/blob/master/screenshots/code_Remove_dropBlock.png)
+### 게임 실행시의 블럭의 움직임(블럭의 낙하 속도, 블럭이 한칸씩 떨어짐, 한 블럭이 떨어지면 다음 블럭이 떨어짐. 등)을 나타낸 코드
